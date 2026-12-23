@@ -1,5 +1,7 @@
 <div align="center">
 
+<strong>Founder &amp; Team Lead · <a href='https://github.com/Gazyava-Technologies-LTD'>Gazyava Team</a></strong>
+
 [![GitHub](https://img.shields.io/badge/github-whmee443-d79921?style=for-the-badge&logo=github&logoColor=ebdbb2&labelColor=3c3836)](https://github.com/whmee443)
 [![Projects](https://img.shields.io/badge/explore-projects-689d6a?style=for-the-badge&logo=git&logoColor=ebdbb2&labelColor=3c3836)](https://github.com/whmee443?tab=repositories)
 
@@ -11,14 +13,14 @@
 
 <div align="center">
 
-![Tools](https://skillicons.dev/icons?i=rust,java,ts&theme=dark)
+![Tools](https://skillicons.dev/icons?i=rust,kotlin,java&theme=dark)
 
 </div>
 
-## 02 / playground
+## 02 / selected projects
 
 | Project | What's inside |
 | :--- | :--- |
+| [**GazChess**](https://github.com/Gazyava-Technologies-LTD/gazchess) | A Rust chess widget with local Stockfish analysis. Find a mistake in a game and replay the position. |
+| [**gazLight**](https://github.com/Gazyava-Technologies-LTD/gazLight) | A Minecraft mod that adds spotlights. Built with Kotlin. |
 | [**gazJava**](https://github.com/whmee443/gazJava) | What if Raycast lived inside Minecraft? |
-| [**didod**](https://github.com/whmee443/didod) | A TypeScript detour into glitch art, inspired by Glitch Lab. |
-| [**neptune**](https://github.com/whmee443/neptune) | The CRM that somehow ended up between blocks and pixels. |
